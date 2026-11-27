@@ -1,6 +1,6 @@
 # The Open Source Solution That Actually Works
 
-In this repo, you will find information about the useful links, I presented during my lighting talk on **[The Open Source Solution That Actually Works](https://ossna2025.sched.com/speaker/usman.ahmad?iframe=no)** at **The Linux Foundation - Open Source Summit North America** 2025 in Denver, Colorado 🇺🇸
+In this repo, you will find information about the useful links, I presented during my talk on **[The Open Source Solution That Actually Works](https://ossna2025.sched.com/speaker/usman.ahmad?iframe=no)** at **The Linux Foundation - Open Source Summit North America** 2025 in Denver, Colorado 🇺🇸
 
 In case any of the links do not work, then please report an issue about it and I will be happy to fix it ASAP.
 
